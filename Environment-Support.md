@@ -1,6 +1,6 @@
 ## Currently
 
-`zeit-ui/react` support these modern browsers:
+Geist UI support these modern browsers:
 
 | <img src="https://user-images.githubusercontent.com/11304944/83020879-c07b5e00-a05b-11ea-8464-e73952991980.png" alt="IE / Edge" width="24px" height="24px" /><br>Edge | <img src="https://user-images.githubusercontent.com/11304944/83020994-e7399480-a05b-11ea-8bb0-d683560f9b9c.png" alt="Firefox" width="24px" height="24px" /><br>Firefox | <img src="https://user-images.githubusercontent.com/11304944/83021038-f7517400-a05b-11ea-8dc4-6962143b1aa6.png" alt="Chrome" width="24px" height="24px" /><br>Chrome | <img src="https://user-images.githubusercontent.com/11304944/83021094-089a8080-a05c-11ea-91e2-58c42bb90333.png" alt="Safari" width="24px" height="24px" /><br>Safari |
 | --- | --- | --- | --- |
